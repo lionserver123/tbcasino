@@ -1,0 +1,126 @@
+[2025-11-27 19:19:42 : INFO] - Re_Smush_It_Task with attachment ID : 11, auto created on : November 27, 2025 07:19:42 
+[2025-11-27 19:19:49 : INFO] - Re_Smush_It_Task with attachment ID : 12, auto created on : November 27, 2025 07:19:49 
+[2025-11-27 19:19:59 : INFO] - Re_Smush_It_Task with attachment ID : 13, auto created on : November 27, 2025 07:19:59 
+[2025-11-27 19:20:13 : INFO] - Re_Smush_It_Task with attachment ID : 14, auto created on : November 27, 2025 07:20:13 
+[2025-11-27 19:20:21 : INFO] - Re_Smush_It_Task with attachment ID : 15, auto created on : November 27, 2025 07:20:21 
+[2025-11-27 19:20:32 : INFO] - Re_Smush_It_Task with attachment ID : 16, auto created on : November 27, 2025 07:20:31 
+[2025-11-27 19:20:40 : INFO] - Re_Smush_It_Task with attachment ID : 17, auto created on : November 27, 2025 07:20:40 
+[2025-11-27 19:20:47 : INFO] - Re_Smush_It_Task with attachment ID : 18, auto created on : November 27, 2025 07:20:47 
+[2025-11-27 19:20:55 : INFO] - Re_Smush_It_Task with attachment ID : 19, auto created on : November 27, 2025 07:20:55 
+[2025-11-27 19:21:03 : INFO] - Re_Smush_It_Task with attachment ID : 20, auto created on : November 27, 2025 07:21:03 
+[2025-11-27 19:21:11 : INFO] - Re_Smush_It_Task with attachment ID : 21, auto created on : November 27, 2025 07:21:11 
+[2025-11-27 19:21:22 : INFO] - Re_Smush_It_Task with attachment ID : 22, auto created on : November 27, 2025 07:21:22 
+[2025-11-27 19:21:29 : INFO] - Re_Smush_It_Task with attachment ID : 23, auto created on : November 27, 2025 07:21:29 
+[2025-11-27 19:21:36 : INFO] - Re_Smush_It_Task with attachment ID : 24, auto created on : November 27, 2025 07:21:36 
+[2025-11-27 19:24:47 : INFO] - A total of 14 tasks of type smush found and will be processed in this iteration 
+[2025-11-27 19:24:47 : DEBUG] - Lock option (updraft_lock_smush, wpqa_options) was created in the database 
+[2025-11-27 19:24:47 : INFO] - Lock (updraft_lock_smush, wpqa_options) acquired after initialising the database 
+[2025-11-27 19:24:47 : INFO] - Processing task with ID : 1, and type 'smush' 
+[2025-11-27 19:24:47 : INFO] - Re_Smush_It_Task with attachment ID : 11, auto created on : November 27, 2025 07:19:42 
+[2025-11-27 19:24:47 : INFO] - File: 1756672036.png, Compression quality: 92 
+[2025-11-27 19:24:51 : INFO] - Backing up the original image - 2025/11/1756672036-updraft-pre-smush-original.png 
+[2025-11-27 19:24:55 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1756672036.png.The file was compressed from 1.04 MB to 386.58 KB, saving 63.65 percent, using WP-Optimize 
+[2025-11-27 19:24:55 : INFO] - Completed processing task with ID : 1, and type 'smush' 
+[2025-11-27 19:24:55 : INFO] - Processing task with ID : 2, and type 'smush' 
+[2025-11-27 19:24:55 : INFO] - Re_Smush_It_Task with attachment ID : 12, auto created on : November 27, 2025 07:19:49 
+[2025-11-27 19:24:55 : INFO] - File: 1756672122.png, Compression quality: 92 
+[2025-11-27 19:24:58 : INFO] - Backing up the original image - 2025/11/1756672122-updraft-pre-smush-original.png 
+[2025-11-27 19:25:02 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1756672122.png.The file was compressed from 956.62 KB to 305.55 KB, saving 68.06 percent, using WP-Optimize 
+[2025-11-27 19:25:02 : INFO] - Completed processing task with ID : 2, and type 'smush' 
+[2025-11-27 19:25:02 : INFO] - Processing task with ID : 3, and type 'smush' 
+[2025-11-27 19:25:02 : INFO] - Re_Smush_It_Task with attachment ID : 13, auto created on : November 27, 2025 07:19:59 
+[2025-11-27 19:25:02 : INFO] - File: 1756672214.png, Compression quality: 92 
+[2025-11-27 19:25:07 : INFO] - Backing up the original image - 2025/11/1756672214-updraft-pre-smush-original.png 
+[2025-11-27 19:25:12 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1756672214.png.The file was compressed from 791.14 KB to 281.42 KB, saving 64.43 percent, using WP-Optimize 
+[2025-11-27 19:25:12 : INFO] - Completed processing task with ID : 3, and type 'smush' 
+[2025-11-27 19:25:12 : INFO] - Processing task with ID : 4, and type 'smush' 
+[2025-11-27 19:25:12 : INFO] - Re_Smush_It_Task with attachment ID : 14, auto created on : November 27, 2025 07:20:13 
+[2025-11-27 19:25:12 : INFO] - File: 1756672254.png, Compression quality: 92 
+[2025-11-27 19:25:16 : INFO] - Backing up the original image - 2025/11/1756672254-updraft-pre-smush-original.png 
+[2025-11-27 19:25:20 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1756672254.png.The file was compressed from 1.05 MB to 344.70 KB, saving 67.95 percent, using WP-Optimize 
+[2025-11-27 19:25:20 : INFO] - Completed processing task with ID : 4, and type 'smush' 
+[2025-11-27 19:25:20 : INFO] - Processing task with ID : 5, and type 'smush' 
+[2025-11-27 19:25:20 : INFO] - Re_Smush_It_Task with attachment ID : 15, auto created on : November 27, 2025 07:20:21 
+[2025-11-27 19:25:20 : INFO] - File: 1756672528.png, Compression quality: 92 
+[2025-11-27 19:25:24 : INFO] - Backing up the original image - 2025/11/1756672528-updraft-pre-smush-original.png 
+[2025-11-27 19:25:28 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1756672528.png.The file was compressed from 1.07 MB to 371.09 KB, saving 66.13 percent, using WP-Optimize 
+[2025-11-27 19:25:28 : INFO] - Completed processing task with ID : 5, and type 'smush' 
+[2025-11-27 19:25:28 : INFO] - Processing task with ID : 6, and type 'smush' 
+[2025-11-27 19:25:28 : INFO] - Re_Smush_It_Task with attachment ID : 16, auto created on : November 27, 2025 07:20:31 
+[2025-11-27 19:25:28 : INFO] - File: 1756672569.png, Compression quality: 92 
+[2025-11-27 19:25:32 : INFO] - Backing up the original image - 2025/11/1756672569-updraft-pre-smush-original.png 
+[2025-11-27 19:25:36 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1756672569.png.The file was compressed from 1.12 MB to 410.49 KB, saving 64.14 percent, using WP-Optimize 
+[2025-11-27 19:25:36 : INFO] - Completed processing task with ID : 6, and type 'smush' 
+[2025-11-27 19:25:36 : INFO] - Processing task with ID : 7, and type 'smush' 
+[2025-11-27 19:25:36 : INFO] - Re_Smush_It_Task with attachment ID : 17, auto created on : November 27, 2025 07:20:40 
+[2025-11-27 19:25:36 : INFO] - File: 1756672627.png, Compression quality: 92 
+[2025-11-27 19:25:39 : INFO] - Backing up the original image - 2025/11/1756672627-updraft-pre-smush-original.png 
+[2025-11-27 19:25:43 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1756672627.png.The file was compressed from 954.57 KB to 355.92 KB, saving 62.71 percent, using WP-Optimize 
+[2025-11-27 19:25:43 : INFO] - Completed processing task with ID : 7, and type 'smush' 
+[2025-11-27 19:25:43 : INFO] - Processing task with ID : 8, and type 'smush' 
+[2025-11-27 19:25:43 : INFO] - Re_Smush_It_Task with attachment ID : 18, auto created on : November 27, 2025 07:20:47 
+[2025-11-27 19:25:43 : INFO] - File: 1756672666.png, Compression quality: 92 
+[2025-11-27 19:25:47 : INFO] - Backing up the original image - 2025/11/1756672666-updraft-pre-smush-original.png 
+[2025-11-27 19:25:51 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1756672666.png.The file was compressed from 1.16 MB to 434.20 KB, saving 63.43 percent, using WP-Optimize 
+[2025-11-27 19:25:51 : INFO] - Completed processing task with ID : 8, and type 'smush' 
+[2025-11-27 19:25:51 : INFO] - Processing task with ID : 9, and type 'smush' 
+[2025-11-27 19:25:51 : INFO] - Re_Smush_It_Task with attachment ID : 19, auto created on : November 27, 2025 07:20:55 
+[2025-11-27 19:25:51 : INFO] - File: 1756672698.png, Compression quality: 92 
+[2025-11-27 19:25:55 : INFO] - Backing up the original image - 2025/11/1756672698-updraft-pre-smush-original.png 
+[2025-11-27 19:25:59 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1756672698.png.The file was compressed from 831.09 KB to 324.21 KB, saving 60.99 percent, using WP-Optimize 
+[2025-11-27 19:25:59 : INFO] - Completed processing task with ID : 9, and type 'smush' 
+[2025-11-27 19:25:59 : INFO] - Processing task with ID : 10, and type 'smush' 
+[2025-11-27 19:25:59 : INFO] - Re_Smush_It_Task with attachment ID : 20, auto created on : November 27, 2025 07:21:03 
+[2025-11-27 19:25:59 : INFO] - File: 1756672734.png, Compression quality: 92 
+[2025-11-27 19:26:03 : INFO] - Backing up the original image - 2025/11/1756672734-updraft-pre-smush-original.png 
+[2025-11-27 19:26:07 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1756672734.png.The file was compressed from 1.13 MB to 399.16 KB, saving 65.53 percent, using WP-Optimize 
+[2025-11-27 19:26:07 : INFO] - Completed processing task with ID : 10, and type 'smush' 
+[2025-11-27 19:26:07 : INFO] - Processing task with ID : 11, and type 'smush' 
+[2025-11-27 19:26:07 : INFO] - Re_Smush_It_Task with attachment ID : 21, auto created on : November 27, 2025 07:21:11 
+[2025-11-27 19:26:07 : INFO] - File: 1761674625.png, Compression quality: 92 
+[2025-11-27 19:26:11 : INFO] - Backing up the original image - 2025/11/1761674625-updraft-pre-smush-original.png 
+[2025-11-27 19:26:15 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1761674625.png.The file was compressed from 1.09 MB to 390.35 KB, saving 65.15 percent, using WP-Optimize 
+[2025-11-27 19:26:15 : INFO] - Completed processing task with ID : 11, and type 'smush' 
+[2025-11-27 19:26:15 : INFO] - Processing task with ID : 12, and type 'smush' 
+[2025-11-27 19:26:15 : INFO] - Re_Smush_It_Task with attachment ID : 22, auto created on : November 27, 2025 07:21:22 
+[2025-11-27 19:26:15 : INFO] - File: 1763153294.png, Compression quality: 92 
+[2025-11-27 19:26:19 : INFO] - Backing up the original image - 2025/11/1763153294-updraft-pre-smush-original.png 
+[2025-11-27 19:26:23 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1763153294.png.The file was compressed from 1.19 MB to 377.72 KB, saving 68.99 percent, using WP-Optimize 
+[2025-11-27 19:26:23 : INFO] - Completed processing task with ID : 12, and type 'smush' 
+[2025-11-27 19:26:23 : INFO] - Processing task with ID : 13, and type 'smush' 
+[2025-11-27 19:26:23 : INFO] - Re_Smush_It_Task with attachment ID : 23, auto created on : November 27, 2025 07:21:29 
+[2025-11-27 19:26:23 : INFO] - File: 1763912129.png, Compression quality: 92 
+[2025-11-27 19:26:26 : INFO] - Backing up the original image - 2025/11/1763912129-updraft-pre-smush-original.png 
+[2025-11-27 19:26:29 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/1763912129.png.The file was compressed from 872.67 KB to 291.29 KB, saving 66.62 percent, using WP-Optimize 
+[2025-11-27 19:26:29 : INFO] - Completed processing task with ID : 13, and type 'smush' 
+[2025-11-27 19:26:29 : INFO] - Processing task with ID : 14, and type 'smush' 
+[2025-11-27 19:26:30 : INFO] - Re_Smush_It_Task with attachment ID : 24, auto created on : November 27, 2025 07:21:36 
+[2025-11-27 19:26:30 : INFO] - File: logo.png, Compression quality: 92 
+[2025-11-27 19:26:30 : INFO] - Backing up the original image - 2025/11/logo-updraft-pre-smush-original.png 
+[2025-11-27 19:26:30 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/logo.png.The file was compressed from 10.14 KB to 4.99 KB, saving 50.82 percent, using WP-Optimize 
+[2025-11-27 19:26:30 : INFO] - Completed processing task with ID : 14, and type 'smush' 
+[2025-11-27 19:26:30 : INFO] - Lock option (updraft_lock_smush, wpqa_options) released 
+[2025-11-27 19:26:30 : INFO] - Successfully processed the queue (smush). 14 tasks were processed out of 14. 
+[2025-11-27 19:26:30 : INFO] - Lock option (updraft_lock_smush, wpqa_options) was deleted from the database 
+[2025-11-27 19:26:30 : INFO] - Cleaning up tasks of type (smush). A total of 14 tasks will be deleted. 
+[2025-11-27 19:27:23 : INFO] - Re_Smush_It_Task with attachment ID : 30, auto created on : November 27, 2025 07:27:23 
+[2025-11-27 19:27:28 : INFO] - Re_Smush_It_Task with attachment ID : 31, auto created on : November 27, 2025 07:27:28 
+[2025-11-27 20:03:11 : INFO] - A total of 2 tasks of type smush found and will be processed in this iteration 
+[2025-11-27 20:03:11 : DEBUG] - Lock option (updraft_lock_smush, wpqa_options) was created in the database 
+[2025-11-27 20:03:11 : INFO] - Lock (updraft_lock_smush, wpqa_options) acquired after initialising the database 
+[2025-11-27 20:03:11 : INFO] - Processing task with ID : 24, and type 'smush' 
+[2025-11-27 20:03:11 : INFO] - Re_Smush_It_Task with attachment ID : 30, auto created on : November 27, 2025 07:27:23 
+[2025-11-27 20:03:11 : INFO] - File: loading-logo.png, Compression quality: 92 
+[2025-11-27 20:03:12 : INFO] - Backing up the original image - 2025/11/loading-logo-updraft-pre-smush-original.png 
+[2025-11-27 20:03:12 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/loading-logo.png.The file was compressed from 10.97 KB to 5.42 KB, saving 50.6 percent, using WP-Optimize 
+[2025-11-27 20:03:12 : INFO] - Completed processing task with ID : 24, and type 'smush' 
+[2025-11-27 20:03:12 : INFO] - Processing task with ID : 25, and type 'smush' 
+[2025-11-27 20:03:12 : INFO] - Re_Smush_It_Task with attachment ID : 31, auto created on : November 27, 2025 07:27:28 
+[2025-11-27 20:03:12 : INFO] - File: cropped-loading-logo.png, Compression quality: 92 
+[2025-11-27 20:03:14 : INFO] - Backing up the original image - 2025/11/cropped-loading-logo-updraft-pre-smush-original.png 
+[2025-11-27 20:03:16 : INFO] - Successfully optimized the image - /home/loancubi/t8casino.tw/wp-content/uploads/2025/11/cropped-loading-logo.png.The file was compressed from 44.57 KB to 39.75 KB, saving 10.81 percent, using WP-Optimize 
+[2025-11-27 20:03:16 : INFO] - Completed processing task with ID : 25, and type 'smush' 
+[2025-11-27 20:03:16 : INFO] - Lock option (updraft_lock_smush, wpqa_options) released 
+[2025-11-27 20:03:16 : INFO] - Successfully processed the queue (smush). 2 tasks were processed out of 2. 
+[2025-11-27 20:03:16 : INFO] - Lock option (updraft_lock_smush, wpqa_options) was deleted from the database 
+[2025-11-27 20:03:16 : INFO] - Cleaning up tasks of type (smush). A total of 2 tasks will be deleted. 

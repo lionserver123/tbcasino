@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /?s=
+Disallow: /page/*/?s=
+Disallow: /search/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: /sitemap.xml
+
+Sitemap: /sitemapgoogle.xml
+Sitemap: /sitemapgoogle.html
